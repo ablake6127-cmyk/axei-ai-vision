@@ -1,0 +1,2 @@
+import { ResourcePage } from '@/components/dashboard/resource-page';
+export default function PromptsPage() { return <ResourcePage eyebrow="Monitoring setup" title="Prompts" description="Define the natural customer questions Axei evaluates across AI models." emptyTitle="Create your first prompt" emptyDescription="Use service, location and discovery questions that reflect how customers ask AI for help." action="New prompt"/>; }

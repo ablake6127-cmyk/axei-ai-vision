@@ -1,0 +1,6 @@
+import Link from 'next/link';
+import { ArrowRight, Sparkles } from 'lucide-react';
+
+export default function Home() {
+  return <main className="min-h-screen bg-[#101526] px-6 py-8 text-white"><nav className="mx-auto flex max-w-6xl items-center justify-between"><div className="flex items-center gap-2 font-semibold"><span className="grid h-8 w-8 place-items-center rounded-lg bg-brand-500"><Sparkles size={16}/></span>Axei</div><Link className="text-sm text-slate-300 hover:text-white" href="/login">Sign in</Link></nav><section className="mx-auto flex max-w-4xl flex-col items-center py-32 text-center"><p className="mb-6 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-blue-200">AI search intelligence for local businesses</p><h1 className="max-w-3xl text-5xl font-semibold tracking-tight sm:text-7xl">Know when AI recommends your business.</h1><p className="mt-7 max-w-xl text-lg leading-8 text-slate-300">Track mentions, citations and competitors across the AI answers your customers rely on.</p><Link href="/signup" className="mt-10 inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-slate-950">Start monitoring <ArrowRight size={16}/></Link></section></main>;
+}

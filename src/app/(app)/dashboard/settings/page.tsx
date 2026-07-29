@@ -1,0 +1,2 @@
+import { ResourcePage } from '@/components/dashboard/resource-page';
+export default function SettingsPage() { return <ResourcePage eyebrow="Workspace" title="Settings" description="Manage organization details, members and monitoring preferences." emptyTitle="Workspace controls" emptyDescription="Organization and team settings will appear here as your workspace is configured." action="Invite member"/>; }

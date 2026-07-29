@@ -1,0 +1,2 @@
+import { ResourcePage } from '@/components/dashboard/resource-page';
+export default function BusinessesPage() { return <ResourcePage eyebrow="Workspace" title="Businesses" description="Manage the local brands you monitor in this workspace." emptyTitle="Add a business to monitor" emptyDescription="Enter the business details, geography and website to establish its AI visibility profile." action="Add business"/>; }

@@ -1,0 +1,2 @@
+import { ResourcePage } from '@/components/dashboard/resource-page';
+export default function CompetitorsPage() { return <ResourcePage eyebrow="Monitoring setup" title="Competitors" description="Track the businesses that compete for recommendations." emptyTitle="No competitors yet" emptyDescription="Add local competitors to compare mentions, rank position and recommendation share." action="Add competitor"/>; }
